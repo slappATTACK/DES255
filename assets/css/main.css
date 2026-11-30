@@ -8832,3 +8832,68 @@ body.research-page {
     background-color: #F28C28;
 }
 
+/* ==================================
+   RESEARCH PAGE SIDE MARGINS
+================================== */
+
+/* Add space along both sides of the entire page */
+body.research-page #wrapper {
+    padding-left: 0.5in;
+    padding-right: 0.5in;
+    box-sizing: border-box;
+}
+
+/* Make sure sections use the available space */
+.research-page #banner .inner,
+.research-page #main .inner {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+}
+
+/* Prevent images from extending beyond the margins */
+.research-page #main img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Keep content inside the screen on smaller devices */
+@media screen and (max-width: 736px) {
+    body.research-page #wrapper {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+/* ==================================
+   DEFINITION BOX
+================================== */
+
+.research-page #one .inner {
+    border: 1px solid #d8d8d8;
+    padding: 40px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background-color: #fafafa;
+    box-sizing: border-box;
+}
+
+/* Definition heading */
+.research-page #one h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* Definition paragraph */
+.research-page #one p {
+    line-height: 1.9;
+    margin-bottom: 0;
+}
+
+/* Smaller box padding on mobile */
+@media screen and (max-width: 736px) {
+    .research-page #one .inner {
+        padding: 22px;
+    }
+}
+
