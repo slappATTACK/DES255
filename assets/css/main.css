@@ -8897,12 +8897,4 @@ body.research-page #wrapper {
     }
 }
 
-/* Iterations page image sizing */
-.iterations-page img {
-  width: 60%;
-  max-width: 600px;
-  height: auto;
-  display: block;
-  margin: 20px auto;
-}
 
